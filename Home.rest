@@ -1,0 +1,11 @@
+===========================
+Welcome to the pyroms wiki!
+===========================
+
+Welcome.::
+
+  import pyroms
+  import bathy_smoothing
+
+Show must go on
+
